@@ -1,0 +1,10 @@
+bin/
+build/
+.work/
+__pycache__/
+.DS_Store
+*.mp3
+*.m4a
+*.wav
+*.speakers.md
+*.review.md

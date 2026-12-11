@@ -1,0 +1,4 @@
+[
+  {"find": "Batam", "replacement": "Badham"},
+  {"find": "corum", "replacement": "quorum"}
+]
