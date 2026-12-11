@@ -1,7 +1,7 @@
 # meeting-diarise
 
 Turns an audio recording into a speaker-labelled transcript on an Apple silicon Mac.
-Written with Claude and described on [rrows.net](https://rrows.net).
+Written with Claude and described in [Smarter meeting recordings (part 2)](https://rrows.net/2026/12/11/smarter-meeting-recordings-part.html) on rrows.net.
 
 ## How it works
 
